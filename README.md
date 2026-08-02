@@ -1,4 +1,4 @@
-Smart Home Electrical Distribution System with UPS
+Residential Home Wiring System Design and Analysis with UPS Integration
 
 Project Overview
 
