@@ -1,4 +1,5 @@
 Smart Home Electrical Distribution System with UPS
+
 Project Overview
 
 This project presents the design and simulation of a residential electrical distribution system consisting of:
